@@ -82,7 +82,7 @@ footer nav a[aria-current=page]{color:var(--ink)}
 html{scroll-behavior:smooth}
 
 </style>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':(function(){try{return localStorage.getItem('sd-consent')==='granted'}catch(e){return false}})()?'granted':'denied'});</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7YYDM4H13T"></script>
 <script>gtag('js',new Date());gtag('config','G-7YYDM4H13T');</script>
 </head>
@@ -205,5 +205,6 @@ html{scroll-behavior:smooth}
 {const v=String.fromCharCode(...'7f727b7b785764727b71737e64677663747f39797263'.match(/../g).map(h=>parseInt(h,16)^23));for(const e of [document.getElementById('em'),...document.querySelectorAll('a.em')]){e.textContent=v;e.href='mailto:'+v}}
 {const ls=[...document.querySelectorAll('aside a')],hs=ls.map(a=>document.getElementById(a.hash.slice(1)));const on=()=>{let k=0;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<innerHeight*.3)k=i});ls.forEach((a,i)=>a.setAttribute('aria-current',i===k))};addEventListener('scroll',on,{passive:true});on()}
 </script>
+<script src="consent.js" defer></script>
 </body>
 </html>
