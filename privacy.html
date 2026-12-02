@@ -1,400 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — Self Dispatch</title>
-    <meta name="description" content="Privacy Policy for Self Dispatch — Operational Flight Plan Briefing Assistant for Airline Pilots.">
-    <meta name="theme-color" content="#000000">
-    <link rel="canonical" href="https://selfdispatch.net/privacy">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<script>try{const q=new URLSearchParams(location.search).get('theme'),t=q||localStorage.getItem('sd-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(q)localStorage.setItem('sd-theme',q)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Self Dispatch</title>
+<meta name="description" content="Privacy Policy for Self Dispatch — Operational Flight Plan Briefing Assistant for Airline Pilots.">
+<link rel="canonical" href="https://selfdispatch.net/privacy">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/favicon-192.png">
+<meta property="og:title" content="Privacy Policy — Self Dispatch">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://selfdispatch.net/privacy">
+<meta property="og:image" content="https://selfdispatch.net/img/og-image.jpg">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jbmono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;
+ --bg:#0b0f16;--ink:#eef2f8;--mute:#98a3b5;--line:rgba(255,255,255,.09);
+ --glass:rgba(17,22,32,.74);--glass2:rgba(255,255,255,.055);--inner:rgba(255,255,255,.04);
+ --blue:#5b97ff;--green:#3fbf7f;--amber:#eda13a;--red:#ef5650;--dep:#b48cff;--arr:#6e95ff;
+ --m-bg:#0d1118;--m-apron:#1c222c;--m-rwy:#3a414d;--m-twy:#2f3846;--m-tl:#232a35;--m-stand:#2a313d;--m-lab:#2f3540;--m-labt:#cfd5de;--m-rlab:#454c58}
+@media (prefers-color-scheme:light){:root{color-scheme:light;
+ --bg:#e9edf2;--ink:#0f141c;--mute:#566174;--line:rgba(15,20,28,.1);
+ --glass:rgba(255,255,255,.86);--glass2:rgba(15,20,28,.05);--inner:rgba(15,20,28,.035);
+ --blue:#3b6ff5;--green:#1f9a5c;--amber:#c96f12;--red:#d6342e;--dep:#8a5cf0;--arr:#3b6ff5;
+ --m-bg:#eef1f5;--m-apron:#dfe3ea;--m-rwy:#a5adb9;--m-twy:#bcc4d0;--m-tl:#d0d6de;--m-stand:#c9cfd8;--m-lab:#ffffff;--m-labt:#2b313b;--m-rlab:#5a6270}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0f16;--ink:#eef2f8;--mute:#98a3b5;--line:rgba(255,255,255,.09);--glass:rgba(17,22,32,.74);--glass2:rgba(255,255,255,.055);--inner:rgba(255,255,255,.04);--blue:#5b97ff;--green:#3fbf7f;--amber:#eda13a;--red:#ef5650;--dep:#b48cff;--arr:#6e95ff;--m-bg:#0d1118;--m-apron:#1c222c;--m-rwy:#3a414d;--m-twy:#2f3846;--m-tl:#232a35;--m-stand:#2a313d;--m-lab:#2f3540;--m-labt:#cfd5de;--m-rlab:#454c58}
+:root[data-theme=light]{color-scheme:light;--bg:#e9edf2;--ink:#0f141c;--mute:#566174;--line:rgba(15,20,28,.1);--glass:rgba(255,255,255,.86);--glass2:rgba(15,20,28,.05);--inner:rgba(15,20,28,.035);--blue:#3b6ff5;--green:#1f9a5c;--amber:#c96f12;--red:#d6342e;--dep:#8a5cf0;--arr:#3b6ff5;--m-bg:#eef1f5;--m-apron:#dfe3ea;--m-rwy:#a5adb9;--m-twy:#bcc4d0;--m-tl:#d0d6de;--m-stand:#c9cfd8;--m-lab:#ffffff;--m-labt:#2b313b;--m-rlab:#5a6270}
+*{box-sizing:border-box;min-width:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 Inter,system-ui;letter-spacing:-.02em}
+.brand svg{width:28px;height:28px}
+.top nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;color:var(--mute);transition:color .2s}.top nav a:hover{color:var(--ink)}
+.store{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--ink);color:var(--bg)!important;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.store svg{width:16px;height:16px}
+.store.soon{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 30%,transparent);cursor:default;user-select:none}
+.store.soon::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);margin-left:2px;box-shadow:0 0 0 3px color-mix(in srgb,var(--amber) 22%,transparent)}
+.top .store{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 28%,transparent);padding:9px 16px}
+.top .store:hover{background:var(--glass2)}
+.top .store.soon:hover{background:transparent}
+.thm{display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--line)}
+.thm button{border:0;background:none;color:var(--mute);font:600 13px/1 "Hanken Grotesk";padding:7px 12px;border-radius:999px;cursor:pointer}
+.thm button[aria-pressed=true]{background:var(--glass2);color:var(--ink)}.thm button:hover{color:var(--ink)}
+footer{position:relative;z-index:3;background:var(--bg);border-top:1px solid var(--line);padding:28px max(5vw,18px) 40px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;color:var(--mute);font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
-        :root {
-            --space: #000000;
-            --upper-atmo: #0C1445;
-            --twilight: #1E3A5F;
-            --white-bright: #F8FAFC;
-            --sunset: #FB923C;
-            --sunset-deep: #EA580C;
-            --ice: #7DD3FC;
-            --white-90: rgba(248, 250, 252, 0.9);
-            --white-70: rgba(248, 250, 252, 0.7);
-            --white-50: rgba(248, 250, 252, 0.5);
-            --white-30: rgba(248, 250, 252, 0.3);
-            --white-10: rgba(248, 250, 252, 0.1);
-            --white-05: rgba(248, 250, 252, 0.05);
-            --green: #22C55E;
-            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-        }
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px max(4vw,18px)}
+@media(max-width:700px){.top nav a{display:none}}
+.doc{display:grid;grid-template-columns:minmax(0,1fr);gap:0 64px;max-width:1080px;margin:0 auto;padding:clamp(40px,8vw,96px) max(5vw,20px) 96px}
+.doc.toc{grid-template-columns:200px minmax(0,1fr)}
+.doc>header{grid-column:1/-1;margin-bottom:clamp(36px,6vw,64px);max-width:68ch}
+.doc h1{font:700 clamp(40px,7vw,76px)/1.02 "Hanken Grotesk",system-ui;letter-spacing:-.035em;margin:0 0 18px}
+.date{margin:0;color:var(--mute);font-size:15px}
+.doc aside{position:sticky;top:28px;align-self:start;font-size:14px}
+.doc aside p{margin:0 0 12px;color:var(--mute);font-weight:600}
+.doc aside ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.doc aside a{display:block;padding:5px 0 5px 14px;margin-left:-1px;border-left:1px solid transparent;color:var(--mute);text-decoration:none;line-height:1.35;transition:color .2s,border-color .2s}
+.doc aside a:hover{color:var(--ink)}.doc aside a[aria-current=true]{color:var(--ink);border-left-color:var(--ink)}
+article{max-width:68ch}
+article .intro{font-size:20px;line-height:1.55;margin:0 0 8px}
+article h2{font:700 24px/1.25 "Hanken Grotesk",system-ui;letter-spacing:-.015em;margin:52px 0 14px;scroll-margin-top:24px}
+article p{margin:0 0 14px;color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
+article ul{margin:0 0 18px;padding-left:20px}article li{margin:0 0 10px;color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
+article li::marker{color:var(--mute)}
+article strong{color:var(--ink);font-weight:650}
+article a{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent);text-underline-offset:3px}
+article a:hover{text-decoration-color:var(--ink)}
+.network-item{padding:16px 0;border-top:1px solid var(--line)}.network-item:last-of-type{border-bottom:1px solid var(--line);margin-bottom:8px}
+.network-item strong{display:block;margin-bottom:4px}.network-item p{margin:0}
+.caps{font-size:15px;letter-spacing:.005em}
+footer nav a[aria-current=page]{color:var(--ink)}
+@media(max-width:900px){.doc.toc{grid-template-columns:minmax(0,1fr)}.doc aside{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
 
-        html {
-            scroll-behavior: smooth;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-
-        body {
-            font-family: var(--font);
-            background: var(--space);
-            background-image: linear-gradient(
-                180deg,
-                var(--space) 0%,
-                #050A1A 10%,
-                var(--upper-atmo) 30%,
-                var(--twilight) 55%,
-                #2A4A6F 70%,
-                #3D2B1A 88%,
-                #1A0F05 100%
-            );
-            background-attachment: fixed;
-            color: var(--white-90);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            overflow-x: hidden;
-            min-height: 100vh;
-        }
-
-        /* --- STARS --- */
-        .stars-field {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-            background:
-                radial-gradient(1.2px 1.2px at 12% 8%, rgba(255,255,255,0.7), transparent),
-                radial-gradient(1.4px 1.4px at 67% 5%, rgba(255,255,255,0.8), transparent),
-                radial-gradient(1px 1px at 35% 12%, rgba(255,255,255,0.5), transparent),
-                radial-gradient(1.3px 1.3px at 82% 18%, rgba(255,255,255,0.65), transparent),
-                radial-gradient(1px 1px at 48% 3%, rgba(255,255,255,0.55), transparent),
-                radial-gradient(1.5px 1.5px at 91% 11%, rgba(255,255,255,0.75), transparent),
-                radial-gradient(1px 1px at 23% 22%, rgba(255,255,255,0.4), transparent),
-                radial-gradient(1.1px 1.1px at 56% 16%, rgba(255,255,255,0.5), transparent),
-                radial-gradient(1px 1px at 5% 28%, rgba(255,255,255,0.35), transparent),
-                radial-gradient(1px 1px at 74% 25%, rgba(255,255,255,0.4), transparent),
-                radial-gradient(0.8px 0.8px at 42% 31%, rgba(255,255,255,0.3), transparent),
-                radial-gradient(1px 1px at 18% 35%, rgba(255,255,255,0.25), transparent),
-                radial-gradient(0.8px 0.8px at 88% 33%, rgba(255,255,255,0.35), transparent),
-                radial-gradient(1px 1px at 61% 29%, rgba(255,255,255,0.3), transparent),
-                radial-gradient(0.8px 0.8px at 15% 44%, rgba(255,255,255,0.15), transparent),
-                radial-gradient(0.8px 0.8px at 52% 47%, rgba(255,255,255,0.12), transparent),
-                radial-gradient(0.7px 0.7px at 70% 42%, rgba(255,255,255,0.15), transparent);
-            -webkit-mask-image: linear-gradient(180deg, white 0%, white 45%, transparent 70%);
-            mask-image: linear-gradient(180deg, white 0%, white 45%, transparent 70%);
-        }
-
-        @keyframes twinkle {
-            0%, 100% { opacity: 0.15; }
-            50% { opacity: 0.9; }
-        }
-
-        @keyframes twinkle-soft {
-            0%, 100% { opacity: 0.1; }
-            50% { opacity: 0.6; }
-        }
-
-        .twinkle-star {
-            position: fixed;
-            width: 2px;
-            height: 2px;
-            border-radius: 50%;
-            background: white;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .twinkle-star--1 { top: 6%; left: 15%; width: 2.5px; height: 2.5px; animation: twinkle 4s ease-in-out infinite; }
-        .twinkle-star--2 { top: 11%; left: 72%; animation: twinkle-soft 5.5s ease-in-out infinite 1.2s; }
-        .twinkle-star--3 { top: 3%; left: 45%; width: 2.2px; height: 2.2px; animation: twinkle 6s ease-in-out infinite 2.8s; }
-        .twinkle-star--4 { top: 19%; left: 88%; animation: twinkle-soft 4.5s ease-in-out infinite 0.5s; }
-        .twinkle-star--5 { top: 25%; left: 30%; width: 1.8px; height: 1.8px; animation: twinkle 7s ease-in-out infinite 3.5s; }
-
-        /* --- HEADER --- */
-        .page-header {
-            position: relative;
-            z-index: 1;
-            padding: 48px 24px 40px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--ice);
-            text-decoration: none;
-            transition: color 200ms ease;
-            margin-bottom: 40px;
-        }
-
-        .back-link:hover {
-            color: var(--white-bright);
-        }
-
-        .back-link svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        .page-header h1 {
-            font-size: clamp(30px, 5vw, 48px);
-            font-weight: 800;
-            color: var(--white-bright);
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            margin-bottom: 8px;
-        }
-
-        .page-header .effective-date {
-            font-size: 15px;
-            color: var(--white-50);
-        }
-
-        /* --- CONTENT --- */
-        .privacy-content {
-            position: relative;
-            z-index: 1;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 24px 100px;
-        }
-
-        .privacy-content .intro {
-            font-size: 17px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 48px;
-            padding-bottom: 32px;
-            border-bottom: 1px solid var(--white-10);
-        }
-
-        .privacy-content h2 {
-            font-size: 22px;
-            font-weight: 700;
-            color: var(--white-bright);
-            letter-spacing: -0.02em;
-            margin-bottom: 16px;
-            margin-top: 48px;
-        }
-
-        .privacy-content h2:first-of-type {
-            margin-top: 0;
-        }
-
-        .privacy-content p {
-            font-size: 15px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 16px;
-        }
-
-        .privacy-content ul {
-            list-style: none;
-            margin-bottom: 20px;
-            padding-left: 0;
-        }
-
-        .privacy-content ul li {
-            position: relative;
-            padding-left: 24px;
-            font-size: 15px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 8px;
-        }
-
-        .privacy-content ul li::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 11px;
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--ice);
-            opacity: 0.6;
-        }
-
-        .privacy-content strong {
-            color: var(--white-90);
-            font-weight: 600;
-        }
-
-        .privacy-content a {
-            color: var(--ice);
-            text-decoration: none;
-            border-bottom: 1px solid rgba(125, 211, 252, 0.3);
-            transition: border-color 200ms ease, color 200ms ease;
-        }
-
-        .privacy-content a:hover {
-            color: var(--white-bright);
-            border-color: var(--white-bright);
-        }
-
-        .privacy-content a:focus-visible {
-            outline: 2px solid var(--ice);
-            outline-offset: 2px;
-        }
-
-        .network-item {
-            background: var(--white-05);
-            border: 1px solid var(--white-10);
-            border-radius: 12px;
-            padding: 20px 24px;
-            margin-bottom: 12px;
-        }
-
-        .network-item strong {
-            display: block;
-            color: var(--sunset);
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-
-        .network-item p {
-            margin-bottom: 0;
-        }
-
-        /* --- FOOTER --- */
-        .footer {
-            position: relative;
-            z-index: 1;
-            border-top: 1px solid var(--white-10);
-            padding: 32px 24px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .footer-inner {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 16px;
-            text-align: center;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 24px;
-        }
-
-        .footer-links a {
-            font-size: 14px;
-            color: var(--white-50);
-            text-decoration: none;
-            transition: color 200ms ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--ice);
-        }
-
-        .footer-copy {
-            font-size: 13px;
-            color: var(--white-50);
-        }
-
-        @media (min-width: 768px) {
-            .page-header {
-                padding: 64px 40px 48px;
-            }
-            .privacy-content {
-                padding: 0 40px 120px;
-            }
-            .footer {
-                padding: 32px 40px;
-            }
-            .footer-inner {
-                flex-direction: row;
-                justify-content: space-between;
-            }
-        }
-
-        a:focus-visible,
-        button:focus-visible {
-            outline: 2px solid var(--ice);
-            outline-offset: 2px;
-        }
-    </style>
+</style>
 </head>
 <body>
+<header class="top">
+ <a class="brand" href="index.html" aria-label="Self Dispatch home"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M100,54C100,70 90,80 72,80L50,80C30,80 16,86 16,106" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/><circle cx="100" cy="44" r="7.5" fill="currentColor"/><path transform="translate(46,40) rotate(45) scale(.68)" d="M0,-46C3.5,-46 5.5,-40 5.5,-30L5.5,-9L42,16L42,24L5.5,12L5.5,25L17,34L17,40L0,36L-17,40L-17,34L-5.5,25L-5.5,12L-42,24L-42,16L-5.5,-9L-5.5,-30C-5.5,-40 -3.5,-46 0,-46Z" fill="currentColor"/></svg>Self Dispatch</a>
+ <nav aria-label="Main"><a href="index.html#flight">The flight</a><a href="index.html#index">The briefing</a><span class="store soon" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1.1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>Coming soon</span></nav>
+</header>
+<main class="doc toc">
+ <header><h1>Privacy Policy</h1><p class="date">Effective date: December 1, 2026</p></header>
+ <aside aria-label="On this page"><p>On this page</p><ol><li><a href="#what-we-do-not-collect">What We Do Not Collect</a></li><li><a href="#airport-notes">Airport Notes</a></li><li><a href="#notifications">Notifications</a></li><li><a href="#usage-statistics">Usage Statistics</a></li><li><a href="#how-your-data-is-stored">How Your Data Is Stored</a></li><li><a href="#network-requests">Network Requests</a></li><li><a href="#third-party-services">Third-Party Services</a></li><li><a href="#do-not-sell">Do Not Sell</a></li><li><a href="#children-s-privacy">Children's Privacy</a></li><li><a href="#your-rights">Your Rights</a></li><li><a href="#data-deletion">Data Deletion</a></li><li><a href="#changes-to-this-policy">Changes to This Policy</a></li><li><a href="#contact-us">Contact Us</a></li></ol></aside>
+ <article>
+<p class="intro">This Privacy Policy describes how Self Dispatch ("the App," "we," "us," or "our") handles your information. We collect as little as we can: most of the App works without an account, and we collect only what is described below.</p>
 
-    <!-- STARS -->
-    <div class="stars-field" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--1" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--2" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--3" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--4" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--5" aria-hidden="true"></div>
-
-    <!-- HEADER -->
-    <header class="page-header">
-        <a href="/index.html" class="back-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-            Back to Self Dispatch
-        </a>
-        <h1>Privacy Policy</h1>
-        <p class="effective-date">Effective date: November 27, 2026</p>
-    </header>
-
-    <!-- CONTENT -->
-    <main class="privacy-content">
-        <p class="intro">This Privacy Policy describes how Self Dispatch ("the App," "we," "us," or "our") handles your information. We collect as little as we can: most of the App works without an account, and we collect only what is described below.</p>
-
-        <h2>What We Do Not Collect</h2>
+        <h2 id="what-we-do-not-collect">What We Do Not Collect</h2>
         <p>We do not collect your flight plans or the data the App generates from them, except the aircraft types described under Notifications and the limited data described under Network Requests, and we do not use advertising or tracking identifiers. Without an account, we do not collect your name, email address or contact details.</p>
         <p>An account is optional. It is needed only to share airport notes and to back up your private notes (see Airport Notes below).</p>
 
-        <h2>Airport Notes</h2>
+        <h2 id="airport-notes">Airport Notes</h2>
         <p>Airport notes are optional. Reading notes does not need an account.</p>
         <ul>
             <li><strong>Account.</strong> If you sign in (with Apple, Google or an email address), we store your sign-in details and the name you choose to show on notes.</li>
             <li><strong>Shared notes.</strong> Notes you choose to share are stored on our server, checked by a moderator, and then shown to other users of the App, with your name only if you choose to show it.</li>
             <li><strong>Private notes and drafts.</strong> While you are signed in, your private notes and the notes you have started writing are backed up to your account so you can continue them on another device. Only you can read them.</li>
             <li><strong>Helpful marks, levels and badges.</strong> When you mark a note as helpful while signed in, the mark is kept with your account so it shows on your other devices; while signed out, it is stored with a code for this device. If you delete your account, its marks stay counted without it. Levels and badges earned by your shared notes are kept with your account and are deleted with it.</li>
-            <li><strong>Reports and abuse prevention.</strong> Reports you send about a note are stored with it. To keep notes free of abuse, a device used to break the <a href="/community-rules.html">Community Rules</a> may be kept from sharing notes.</li>
+            <li><strong>Reports and abuse prevention.</strong> Reports you send about a note are stored with it. To keep notes free of abuse, a device used to break the <a href="community-rules.html">Community Rules</a> may be kept from sharing notes.</li>
         </ul>
 
-        <h2>Notifications</h2>
+        <h2 id="notifications">Notifications</h2>
         <p>The App asks whether it may send you notifications. You choose in the prompt that iOS shows, and you can change your choice at any time in iOS Settings.</p>
         <p>To send messages, the App keeps a record for this device on our server. It holds what is needed to deliver messages and to choose who receives them, such as the device model, the App version, the time zone, the aircraft types you fly and your notification choices. When you are signed in, the record also holds your account, so we can tell you about your own notes. The record is kept even if you do not allow notifications, so messages inside the App can still reach you.</p>
         <p>We use this record, together with the usage data described below, to send messages to groups of pilots: news about the App (such as a new version or a fix), news about your notes, review alerts to moderators, and new features and tips.</p>
         <p>You can turn off "New features and tips" and "News about my notes" in the App (Settings → Notifications). Messages about the App itself stop only when you turn off notifications for the App in iOS Settings. Messages shown inside the App, as a card in the flight list, can be closed and do not come back.</p>
         <p>Signing out or deleting your account removes your account from the record. The record is not sold, not used for advertising and not used to track you across other apps or websites.</p>
 
-        <h2>Usage Statistics</h2>
-        <p>To improve the App and your experience with it, the App collects usage statistics about how it is used, and technical data such as crash and performance information. This data is sent with a random code made for this device. The same code is in the device record described under Notifications, so usage data is connected to this device's record and is used to send messages to groups of pilots. It never contains the content of your flight plans; a flight is counted with a one-way code made on your device, from which the flight cannot be read. Usage data is never sold and never used for advertising or to track you across other apps or websites.</p>
+        <h2 id="usage-statistics">Usage Statistics</h2>
+        <p>To improve the App and your experience with it, the App collects usage statistics about how it is used, and technical data such as crash and performance information. This data is sent with a random code made for this device. The same code is in the device record described under Notifications, so usage data is connected to this device's record and is used to send messages to groups of pilots. It never contains the content of your flight plans; a flight is counted with a one-way code made on your device, from which the flight cannot be read. Usage data is never sold and never used for advertising or to track you across other apps or websites. It includes whether the App is subscribed, and an approximate location (country and city) worked out from your internet connection, not from your device's location services.</p>
         <p>It is processed on our behalf by an analytics service provider, used only to improve the App and to choose who receives our messages, and kept for no longer than one year. When your device is offline, it is kept on the device and sent when it is online again.</p>
 
-        <h2>How Your Data Is Stored</h2>
+        <h2 id="how-your-data-is-stored">How Your Data Is Stored</h2>
         <p>All documents you import and all data the App generates from those documents are stored <strong>locally on your device only</strong>, except the aircraft types described under Notifications and the limited data described under Network Requests. There is no cloud synchronization or remote backup of your flight data, and no way for us to access the data on your device. Only the airport notes features and the device record described above, and that limited data, are stored on our server.</p>
         <p>Your app preferences (such as display theme) are also stored locally on your device.</p>
 
-        <h2>Network Requests</h2>
+        <h2 id="network-requests">Network Requests</h2>
         <p>The App connects to the internet in the following situations:</p>
 
         <div class="network-item">
             <strong>Weather data</strong>
-            <p>The App sends standard airport identifier codes (ICAO codes, such as "KJFK") to a public aviation weather service to retrieve current weather reports. No personal information is included in these requests.</p>
+            <p>The App sends standard airport identifier codes (ICAO codes, such as "KJFK") to a public aviation weather service to retrieve current weather reports. When you open the route turbulence chart, it sends points along the route and their times to a public weather service. No personal information is included in these requests.</p>
         </div>
 
         <div class="network-item">
@@ -413,6 +146,11 @@
         </div>
 
         <div class="network-item">
+            <strong>Procedure names</strong>
+            <p>To suggest names when you write an airport note, the App sends the departure and arrival procedure names read from your flight plans, with the airport code, to our server. They are sent without your account or any device identifier.</p>
+        </div>
+
+        <div class="network-item">
             <strong>Usage statistics</strong>
             <p>The App sends the usage statistics and technical data described above to our analytics service provider.</p>
         </div>
@@ -428,41 +166,40 @@
         </div>
 
 
-        <h2>Third-Party Services</h2>
-        <p>The App does not include any third-party advertising, tracking, or social media frameworks. Usage statistics and technical data are processed by an analytics service provider on our behalf, only to help us improve the App and to choose who receives our messages; they are not used for advertising or tracking and are not shared with anyone else. We do not share your information with any third party for any purpose, including marketing or advertising.</p>
+        <h2 id="third-party-services">Third-Party Services</h2>
+        <p>The App does not include any third-party advertising, tracking, or social media frameworks. Usage statistics and technical data are processed by an analytics service provider on our behalf, only to help us improve the App and to choose who receives our messages; they are not used for advertising or tracking and are not shared with anyone else. We do not share your information with anyone for marketing or advertising. The services that run sign-in, our server, email and notifications for us handle data only on our behalf.</p>
 
-        <h2>Do Not Sell</h2>
+        <h2 id="do-not-sell">Do Not Sell</h2>
         <p>We do not sell, rent, trade, or otherwise transfer your information to anyone. This includes the usage statistics, the technical data and the device record.</p>
 
-        <h2>Children's Privacy</h2>
+        <h2 id="children-s-privacy">Children's Privacy</h2>
         <p>The App is not directed to children under the age of 13 (or 16 in the European Economic Area). We do not knowingly collect any information from children.</p>
 
-        <h2>Your Rights</h2>
+        <h2 id="your-rights">Your Rights</h2>
         <p>Under applicable data protection laws (including GDPR, CCPA, and similar regulations), you may have rights regarding your personal data, such as the right to access, correct, delete, or port your data. If you have an account, you can change the name shown on your notes and delete your account at any time in the App (Profile). Usage statistics and the device record are connected to a random code for your device; to ask about them, contact us using the information below.</p>
         <p>If you have any questions about your privacy rights in connection with the App, please contact us using the information below.</p>
 
-        <h2>Data Deletion</h2>
-        <p>You can delete all App data at any time by removing the App from your device. Your documents and flight data are never stored on our servers, so deletion from your device is immediate and complete. Removing the App deletes the data stored in it; some technical identifiers may remain on the device. Usage statistics sent earlier are deleted within one year. You can also delete individual items from within the App.</p>
+        <h2 id="data-deletion">Data Deletion</h2>
+        <p>You can delete all App data at any time by removing the App from your device. Your documents are never stored on our servers, so their deletion from your device is immediate and complete. Removing the App deletes the data stored in it; some technical identifiers may remain on the device. Usage statistics sent earlier are deleted within one year. You can also delete individual items from within the App.</p>
         <p>Deleting your account removes your account, your private-note backup and your notes still waiting for review, and removes your account from the device record. Notes you already shared stay available to other users without your name. Removing the App does not delete your account.</p>
 
-        <h2>Changes to This Policy</h2>
+        <h2 id="changes-to-this-policy">Changes to This Policy</h2>
         <p>We may update this Privacy Policy from time to time. When we do, we will revise the "Effective date" at the top of this page. We encourage you to review this page periodically. Your continued use of the App after any changes constitutes your acceptance of the updated policy.</p>
 
-        <h2>Contact Us</h2>
+        <h2 id="contact-us">Contact Us</h2>
         <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-        <p><a href="mailto:hello@selfdispatch.net">hello@selfdispatch.net</a></p>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-inner">
-            <span class="footer-copy">&copy; 2026 Self Dispatch</span>
-            <div class="footer-links">
-                <a href="index.html">Home</a>
-                <a href="mailto:hello@selfdispatch.net">Support</a>
-            </div>
-        </div>
-    </footer>
-
+        <p><a class="em" href="#" rel="nofollow">hello [at] selfdispatch [dot] net</a></p>
+ </article>
+</main>
+<footer>
+ <span>© 2026 Self Dispatch · <a id="em" href="#" rel="nofollow"></a></span>
+ <div class="thm" role="group" aria-label="Appearance"><button type="button" data-t="auto">Auto</button><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></div>
+ <nav aria-label="Legal"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="community-rules.html">Community Rules</a><a href="support.html">Support</a></nav>
+</footer>
+<script>
+{const r=document.documentElement,bs=[...document.querySelectorAll('.thm button')],set=t=>{if(t==='auto')delete r.dataset.theme;else r.dataset.theme=t;try{t==='auto'?localStorage.removeItem('sd-theme'):localStorage.setItem('sd-theme',t)}catch(e){}bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.t)));bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===(r.dataset.theme||'auto')))}
+{const v=String.fromCharCode(...'7f727b7b785764727b71737e64677663747f39797263'.match(/../g).map(h=>parseInt(h,16)^23));for(const e of [document.getElementById('em'),...document.querySelectorAll('a.em')]){e.textContent=v;e.href='mailto:'+v}}
+{const ls=[...document.querySelectorAll('aside a')],hs=ls.map(a=>document.getElementById(a.hash.slice(1)));const on=()=>{let k=0;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<innerHeight*.3)k=i});ls.forEach((a,i)=>a.setAttribute('aria-current',i===k))};addEventListener('scroll',on,{passive:true});on()}
+</script>
 </body>
 </html>

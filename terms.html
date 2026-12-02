@@ -1,367 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service — Self Dispatch</title>
-    <meta name="description" content="Terms of Service for Self Dispatch — Operational Flight Plan Briefing Assistant for Airline Pilots.">
-    <meta name="theme-color" content="#000000">
-    <link rel="canonical" href="https://selfdispatch.net/terms">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<script>try{const q=new URLSearchParams(location.search).get('theme'),t=q||localStorage.getItem('sd-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;if(q)localStorage.setItem('sd-theme',q)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Self Dispatch</title>
+<meta name="description" content="Terms of Service for Self Dispatch — Operational Flight Plan Briefing Assistant for Airline Pilots.">
+<link rel="canonical" href="https://selfdispatch.net/terms">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/favicon-192.png">
+<meta property="og:title" content="Terms of Service — Self Dispatch">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://selfdispatch.net/terms">
+<meta property="og:image" content="https://selfdispatch.net/img/og-image.jpg">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jbmono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;
+ --bg:#0b0f16;--ink:#eef2f8;--mute:#98a3b5;--line:rgba(255,255,255,.09);
+ --glass:rgba(17,22,32,.74);--glass2:rgba(255,255,255,.055);--inner:rgba(255,255,255,.04);
+ --blue:#5b97ff;--green:#3fbf7f;--amber:#eda13a;--red:#ef5650;--dep:#b48cff;--arr:#6e95ff;
+ --m-bg:#0d1118;--m-apron:#1c222c;--m-rwy:#3a414d;--m-twy:#2f3846;--m-tl:#232a35;--m-stand:#2a313d;--m-lab:#2f3540;--m-labt:#cfd5de;--m-rlab:#454c58}
+@media (prefers-color-scheme:light){:root{color-scheme:light;
+ --bg:#e9edf2;--ink:#0f141c;--mute:#566174;--line:rgba(15,20,28,.1);
+ --glass:rgba(255,255,255,.86);--glass2:rgba(15,20,28,.05);--inner:rgba(15,20,28,.035);
+ --blue:#3b6ff5;--green:#1f9a5c;--amber:#c96f12;--red:#d6342e;--dep:#8a5cf0;--arr:#3b6ff5;
+ --m-bg:#eef1f5;--m-apron:#dfe3ea;--m-rwy:#a5adb9;--m-twy:#bcc4d0;--m-tl:#d0d6de;--m-stand:#c9cfd8;--m-lab:#ffffff;--m-labt:#2b313b;--m-rlab:#5a6270}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b0f16;--ink:#eef2f8;--mute:#98a3b5;--line:rgba(255,255,255,.09);--glass:rgba(17,22,32,.74);--glass2:rgba(255,255,255,.055);--inner:rgba(255,255,255,.04);--blue:#5b97ff;--green:#3fbf7f;--amber:#eda13a;--red:#ef5650;--dep:#b48cff;--arr:#6e95ff;--m-bg:#0d1118;--m-apron:#1c222c;--m-rwy:#3a414d;--m-twy:#2f3846;--m-tl:#232a35;--m-stand:#2a313d;--m-lab:#2f3540;--m-labt:#cfd5de;--m-rlab:#454c58}
+:root[data-theme=light]{color-scheme:light;--bg:#e9edf2;--ink:#0f141c;--mute:#566174;--line:rgba(15,20,28,.1);--glass:rgba(255,255,255,.86);--glass2:rgba(15,20,28,.05);--inner:rgba(15,20,28,.035);--blue:#3b6ff5;--green:#1f9a5c;--amber:#c96f12;--red:#d6342e;--dep:#8a5cf0;--arr:#3b6ff5;--m-bg:#eef1f5;--m-apron:#dfe3ea;--m-rwy:#a5adb9;--m-twy:#bcc4d0;--m-tl:#d0d6de;--m-stand:#c9cfd8;--m-lab:#ffffff;--m-labt:#2b313b;--m-rlab:#5a6270}
+*{box-sizing:border-box;min-width:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:10px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 Inter,system-ui;letter-spacing:-.02em}
+.brand svg{width:28px;height:28px}
+.top nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:15px}
+.top nav a{text-decoration:none;color:var(--mute);transition:color .2s}.top nav a:hover{color:var(--ink)}
+.store{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:var(--ink);color:var(--bg)!important;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.store svg{width:16px;height:16px}
+.store.soon{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 30%,transparent);cursor:default;user-select:none}
+.store.soon::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);margin-left:2px;box-shadow:0 0 0 3px color-mix(in srgb,var(--amber) 22%,transparent)}
+.top .store{background:transparent;color:var(--ink)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 28%,transparent);padding:9px 16px}
+.top .store:hover{background:var(--glass2)}
+.top .store.soon:hover{background:transparent}
+.thm{display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--line)}
+.thm button{border:0;background:none;color:var(--mute);font:600 13px/1 "Hanken Grotesk";padding:7px 12px;border-radius:999px;cursor:pointer}
+.thm button[aria-pressed=true]{background:var(--glass2);color:var(--ink)}.thm button:hover{color:var(--ink)}
+footer{position:relative;z-index:3;background:var(--bg);border-top:1px solid var(--line);padding:28px max(5vw,18px) 40px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;color:var(--mute);font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
-        :root {
-            --space: #000000;
-            --upper-atmo: #0C1445;
-            --twilight: #1E3A5F;
-            --white-bright: #F8FAFC;
-            --sunset: #FB923C;
-            --sunset-deep: #EA580C;
-            --ice: #7DD3FC;
-            --white-90: rgba(248, 250, 252, 0.9);
-            --white-70: rgba(248, 250, 252, 0.7);
-            --white-50: rgba(248, 250, 252, 0.5);
-            --white-30: rgba(248, 250, 252, 0.3);
-            --white-10: rgba(248, 250, 252, 0.1);
-            --white-05: rgba(248, 250, 252, 0.05);
-            --green: #22C55E;
-            --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-        }
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px max(4vw,18px)}
+@media(max-width:700px){.top nav a{display:none}}
+.doc{display:grid;grid-template-columns:minmax(0,1fr);gap:0 64px;max-width:1080px;margin:0 auto;padding:clamp(40px,8vw,96px) max(5vw,20px) 96px}
+.doc.toc{grid-template-columns:200px minmax(0,1fr)}
+.doc>header{grid-column:1/-1;margin-bottom:clamp(36px,6vw,64px);max-width:68ch}
+.doc h1{font:700 clamp(40px,7vw,76px)/1.02 "Hanken Grotesk",system-ui;letter-spacing:-.035em;margin:0 0 18px}
+.date{margin:0;color:var(--mute);font-size:15px}
+.doc aside{position:sticky;top:28px;align-self:start;font-size:14px}
+.doc aside p{margin:0 0 12px;color:var(--mute);font-weight:600}
+.doc aside ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.doc aside a{display:block;padding:5px 0 5px 14px;margin-left:-1px;border-left:1px solid transparent;color:var(--mute);text-decoration:none;line-height:1.35;transition:color .2s,border-color .2s}
+.doc aside a:hover{color:var(--ink)}.doc aside a[aria-current=true]{color:var(--ink);border-left-color:var(--ink)}
+article{max-width:68ch}
+article .intro{font-size:20px;line-height:1.55;margin:0 0 8px}
+article h2{font:700 24px/1.25 "Hanken Grotesk",system-ui;letter-spacing:-.015em;margin:52px 0 14px;scroll-margin-top:24px}
+article p{margin:0 0 14px;color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
+article ul{margin:0 0 18px;padding-left:20px}article li{margin:0 0 10px;color:color-mix(in srgb,var(--ink) 86%,var(--mute))}
+article li::marker{color:var(--mute)}
+article strong{color:var(--ink);font-weight:650}
+article a{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent);text-underline-offset:3px}
+article a:hover{text-decoration-color:var(--ink)}
+.network-item{padding:16px 0;border-top:1px solid var(--line)}.network-item:last-of-type{border-bottom:1px solid var(--line);margin-bottom:8px}
+.network-item strong{display:block;margin-bottom:4px}.network-item p{margin:0}
+.caps{font-size:15px;letter-spacing:.005em}
+footer nav a[aria-current=page]{color:var(--ink)}
+@media(max-width:900px){.doc.toc{grid-template-columns:minmax(0,1fr)}.doc aside{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
 
-        html {
-            scroll-behavior: smooth;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-
-        body {
-            font-family: var(--font);
-            background: var(--space);
-            background-image: linear-gradient(
-                180deg,
-                var(--space) 0%,
-                #050A1A 10%,
-                var(--upper-atmo) 30%,
-                var(--twilight) 55%,
-                #2A4A6F 70%,
-                #3D2B1A 88%,
-                #1A0F05 100%
-            );
-            background-attachment: fixed;
-            color: var(--white-90);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            overflow-x: hidden;
-            min-height: 100vh;
-        }
-
-        /* --- STARS --- */
-        .stars-field {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-            background:
-                radial-gradient(1.2px 1.2px at 12% 8%, rgba(255,255,255,0.7), transparent),
-                radial-gradient(1.4px 1.4px at 67% 5%, rgba(255,255,255,0.8), transparent),
-                radial-gradient(1px 1px at 35% 12%, rgba(255,255,255,0.5), transparent),
-                radial-gradient(1.3px 1.3px at 82% 18%, rgba(255,255,255,0.65), transparent),
-                radial-gradient(1px 1px at 48% 3%, rgba(255,255,255,0.55), transparent),
-                radial-gradient(1.5px 1.5px at 91% 11%, rgba(255,255,255,0.75), transparent),
-                radial-gradient(1px 1px at 23% 22%, rgba(255,255,255,0.4), transparent),
-                radial-gradient(1.1px 1.1px at 56% 16%, rgba(255,255,255,0.5), transparent),
-                radial-gradient(1px 1px at 5% 28%, rgba(255,255,255,0.35), transparent),
-                radial-gradient(1px 1px at 74% 25%, rgba(255,255,255,0.4), transparent),
-                radial-gradient(0.8px 0.8px at 42% 31%, rgba(255,255,255,0.3), transparent),
-                radial-gradient(1px 1px at 18% 35%, rgba(255,255,255,0.25), transparent),
-                radial-gradient(0.8px 0.8px at 88% 33%, rgba(255,255,255,0.35), transparent),
-                radial-gradient(1px 1px at 61% 29%, rgba(255,255,255,0.3), transparent),
-                radial-gradient(0.8px 0.8px at 15% 44%, rgba(255,255,255,0.15), transparent),
-                radial-gradient(0.8px 0.8px at 52% 47%, rgba(255,255,255,0.12), transparent),
-                radial-gradient(0.7px 0.7px at 70% 42%, rgba(255,255,255,0.15), transparent);
-            -webkit-mask-image: linear-gradient(180deg, white 0%, white 45%, transparent 70%);
-            mask-image: linear-gradient(180deg, white 0%, white 45%, transparent 70%);
-        }
-
-        @keyframes twinkle {
-            0%, 100% { opacity: 0.15; }
-            50% { opacity: 0.9; }
-        }
-
-        @keyframes twinkle-soft {
-            0%, 100% { opacity: 0.1; }
-            50% { opacity: 0.6; }
-        }
-
-        .twinkle-star {
-            position: fixed;
-            width: 2px;
-            height: 2px;
-            border-radius: 50%;
-            background: white;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .twinkle-star--1 { top: 6%; left: 15%; width: 2.5px; height: 2.5px; animation: twinkle 4s ease-in-out infinite; }
-        .twinkle-star--2 { top: 11%; left: 72%; animation: twinkle-soft 5.5s ease-in-out infinite 1.2s; }
-        .twinkle-star--3 { top: 3%; left: 45%; width: 2.2px; height: 2.2px; animation: twinkle 6s ease-in-out infinite 2.8s; }
-        .twinkle-star--4 { top: 19%; left: 88%; animation: twinkle-soft 4.5s ease-in-out infinite 0.5s; }
-        .twinkle-star--5 { top: 25%; left: 30%; width: 1.8px; height: 1.8px; animation: twinkle 7s ease-in-out infinite 3.5s; }
-
-        /* --- HEADER --- */
-        .page-header {
-            position: relative;
-            z-index: 1;
-            padding: 48px 24px 40px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--ice);
-            text-decoration: none;
-            transition: color 200ms ease;
-            margin-bottom: 40px;
-        }
-
-        .back-link:hover {
-            color: var(--white-bright);
-        }
-
-        .back-link svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        .page-header h1 {
-            font-size: clamp(30px, 5vw, 48px);
-            font-weight: 800;
-            color: var(--white-bright);
-            letter-spacing: -0.03em;
-            line-height: 1.1;
-            margin-bottom: 8px;
-        }
-
-        .page-header .effective-date {
-            font-size: 15px;
-            color: var(--white-50);
-        }
-
-        /* --- CONTENT --- */
-        .privacy-content {
-            position: relative;
-            z-index: 1;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 0 24px 100px;
-        }
-
-        .privacy-content .intro {
-            font-size: 17px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 48px;
-            padding-bottom: 32px;
-            border-bottom: 1px solid var(--white-10);
-        }
-
-        .privacy-content h2 {
-            font-size: 22px;
-            font-weight: 700;
-            color: var(--white-bright);
-            letter-spacing: -0.02em;
-            margin-bottom: 16px;
-            margin-top: 48px;
-        }
-
-        .privacy-content h2:first-of-type {
-            margin-top: 0;
-        }
-
-        .privacy-content p {
-            font-size: 15px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 16px;
-        }
-
-        .privacy-content ul {
-            list-style: none;
-            margin-bottom: 20px;
-            padding-left: 0;
-        }
-
-        .privacy-content ul li {
-            position: relative;
-            padding-left: 24px;
-            font-size: 15px;
-            color: var(--white-70);
-            line-height: 1.75;
-            margin-bottom: 8px;
-        }
-
-        .privacy-content ul li::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 11px;
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--ice);
-            opacity: 0.6;
-        }
-
-        .privacy-content strong {
-            color: var(--white-90);
-            font-weight: 600;
-        }
-
-        .privacy-content a {
-            color: var(--ice);
-            text-decoration: none;
-            border-bottom: 1px solid rgba(125, 211, 252, 0.3);
-            transition: border-color 200ms ease, color 200ms ease;
-        }
-
-        .privacy-content a:hover {
-            color: var(--white-bright);
-            border-color: var(--white-bright);
-        }
-
-        .privacy-content a:focus-visible {
-            outline: 2px solid var(--ice);
-            outline-offset: 2px;
-        }
-
-        .network-item {
-            background: var(--white-05);
-            border: 1px solid var(--white-10);
-            border-radius: 12px;
-            padding: 20px 24px;
-            margin-bottom: 12px;
-        }
-
-        .network-item strong {
-            display: block;
-            color: var(--sunset);
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 6px;
-        }
-
-        .network-item p {
-            margin-bottom: 0;
-        }
-
-        /* --- FOOTER --- */
-        .footer {
-            position: relative;
-            z-index: 1;
-            border-top: 1px solid var(--white-10);
-            padding: 32px 24px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .footer-inner {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 16px;
-            text-align: center;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 24px;
-        }
-
-        .footer-links a {
-            font-size: 14px;
-            color: var(--white-50);
-            text-decoration: none;
-            transition: color 200ms ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--ice);
-        }
-
-        .footer-copy {
-            font-size: 13px;
-            color: var(--white-50);
-        }
-
-        @media (min-width: 768px) {
-            .page-header {
-                padding: 64px 40px 48px;
-            }
-            .privacy-content {
-                padding: 0 40px 120px;
-            }
-            .footer {
-                padding: 32px 40px;
-            }
-            .footer-inner {
-                flex-direction: row;
-                justify-content: space-between;
-            }
-        }
-
-        a:focus-visible,
-        button:focus-visible {
-            outline: 2px solid var(--ice);
-            outline-offset: 2px;
-        }
-    </style>
+</style>
 </head>
 <body>
-
-    <!-- STARS -->
-    <div class="stars-field" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--1" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--2" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--3" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--4" aria-hidden="true"></div>
-    <div class="twinkle-star twinkle-star--5" aria-hidden="true"></div>
-
-    <!-- HEADER -->
-    <header class="page-header">
-        <a href="/index.html" class="back-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-            Back to Self Dispatch
-        </a>
-        <h1>Terms of Service</h1>
-        <p class="effective-date">Effective date: November 8, 2026</p>
-    </header>
-
-    <!-- CONTENT -->
-    <main class="privacy-content">
-        <p class="intro">Please read these Terms of Service carefully before using Self Dispatch. By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.</p>
-        <h2>1. Description of Service</h2>
+<header class="top">
+ <a class="brand" href="index.html" aria-label="Self Dispatch home"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M100,54C100,70 90,80 72,80L50,80C30,80 16,86 16,106" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/><circle cx="100" cy="44" r="7.5" fill="currentColor"/><path transform="translate(46,40) rotate(45) scale(.68)" d="M0,-46C3.5,-46 5.5,-40 5.5,-30L5.5,-9L42,16L42,24L5.5,12L5.5,25L17,34L17,40L0,36L-17,40L-17,34L-5.5,25L-5.5,12L-42,24L-42,16L-5.5,-9L-5.5,-30C-5.5,-40 -3.5,-46 0,-46Z" fill="currentColor"/></svg>Self Dispatch</a>
+ <nav aria-label="Main"><a href="index.html#flight">The flight</a><a href="index.html#index">The briefing</a><span class="store soon" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1-2.8-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1.1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>Coming soon</span></nav>
+</header>
+<main class="doc toc">
+ <header><h1>Terms of Service</h1><p class="date">Effective date: December 1, 2026</p></header>
+ <aside aria-label="On this page"><p>On this page</p><ol><li><a href="#1-description-of-service">1. Description of Service</a></li><li><a href="#2-important-aviation-disclaimer">2. Important Aviation Disclaimer</a></li><li><a href="#3-user-responsibilities">3. User Responsibilities</a></li><li><a href="#4-no-professional-advice">4. No Professional Advice</a></li><li><a href="#5-third-party-data">5. Third-Party Data</a></li><li><a href="#6-user-content-airport-notes">6. User Content (Airport Notes)</a></li><li><a href="#7-subscriptions-and-purchases">7. Subscriptions and Purchases</a></li><li><a href="#8-license">8. License</a></li><li><a href="#9-intellectual-property">9. Intellectual Property</a></li><li><a href="#10-disclaimer-of-warranties">10. Disclaimer of Warranties</a></li><li><a href="#11-limitation-of-liability">11. Limitation of Liability</a></li><li><a href="#12-indemnification">12. Indemnification</a></li><li><a href="#13-modifications">13. Modifications</a></li><li><a href="#14-termination">14. Termination</a></li><li><a href="#15-governing-law">15. Governing Law</a></li><li><a href="#16-severability">16. Severability</a></li><li><a href="#17-entire-agreement">17. Entire Agreement</a></li><li><a href="#contact-us">Contact Us</a></li></ol></aside>
+ <article>
+<p class="intro">Please read these Terms of Service carefully before using Self Dispatch. By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree to these Terms, do not use the App.</p>
+        <h2 id="1-description-of-service">1. Description of Service</h2>
         <p>The App is a personal reference and briefing tool that processes operational flight plan PDF documents into a structured, readable format. The App is designed to assist professional pilots with flight preparation by organizing information already contained in their official documents.</p>
-        <h2>2. Important Aviation Disclaimer</h2>
+        <h2 id="2-important-aviation-disclaimer">2. Important Aviation Disclaimer</h2>
         <p><strong>THE APP IS NOT A CERTIFIED AVIATION TOOL.</strong></p>
         <p>The App is not certified, approved, endorsed, or verified by any civil aviation authority, airline operator, aircraft manufacturer, or regulatory body. The App is not an Electronic Flight Bag (EFB), nor is it a replacement for any certified operational tool or system.</p>
         <p><strong>THE APP IS FOR INFORMATIONAL AND REFERENCE PURPOSES ONLY.</strong></p>
@@ -377,7 +110,7 @@
             <li>Failures caused by changes in document format or structure</li>
         </ul>
         <p>You are solely responsible for verifying all information presented by the App against original source documents.</p>
-        <h2>3. User Responsibilities</h2>
+        <h2 id="3-user-responsibilities">3. User Responsibilities</h2>
         <p>By using the App, you acknowledge and agree that:</p>
         <ul>
             <li>You are a qualified aviation professional who understands the limitations of automated document processing.</li>
@@ -387,15 +120,20 @@
             <li>The App does not replace your professional judgment, training, standard operating procedures, or regulatory obligations.</li>
             <li>You will comply with all applicable laws, regulations, and operational procedures when using the App.</li>
         </ul>
-        <h2>4. No Professional Advice</h2>
+        <h2 id="4-no-professional-advice">4. No Professional Advice</h2>
         <p>Nothing in the App constitutes professional, operational, legal, or regulatory advice. The App is a convenience tool that reorganizes information from documents you provide. Any assessments, flags, or indicators shown by the App are automated interpretations and may be incorrect.</p>
-        <h2>5. Third-Party Data</h2>
+        <h2 id="5-third-party-data">5. Third-Party Data</h2>
         <p>The App may display weather information, ATIS reports, airport clearance data, or other information obtained from external public sources. We do not control, verify, or guarantee the accuracy, completeness, or timeliness of any data from external sources. Such data is provided for convenience only and must be verified against official sources.</p>
-        <h2>6. User Content (Airport Notes)</h2>
+        <h2 id="6-user-content-airport-notes">6. User Content (Airport Notes)</h2>
         <p>Airport notes are written by users of the App. They are information only and are not checked for accuracy: always follow official documents, NOTAMs and ATC.</p>
-        <p>When you share a note, you allow us to store it, show it to other users of the App and keep it available, without your name, after your account is deleted. You are responsible for what you write, and it must follow the <a href="/community-rules.html">Community Rules</a>.</p>
+        <p>When you share a note, you allow us to store it, show it to other users of the App and keep it available, without your name, after your account is deleted. You are responsible for what you write, and it must follow the <a href="community-rules.html">Community Rules</a>.</p>
         <p>We do not tolerate offensive or abusive content. We may decline, hide, correct or remove any note, and may close an account or device that breaks these Terms or the Community Rules.</p>
-        <h2>7. License</h2>
+        <h2 id="7-subscriptions-and-purchases">7. Subscriptions and Purchases</h2>
+        <p>Your first week is free, starting with your first import. After it, importing new flight plans needs a subscription or the one-time Lifetime purchase. Flights you have already imported stay available without one.</p>
+        <p>Subscriptions are sold monthly or yearly through your Apple Account. A free trial, when offered, is shown with its length before you confirm. Payment is charged to your Apple Account when you confirm, or at the end of the free trial. A subscription renews automatically for the same period unless it is cancelled at least 24 hours before the end of the current period. You can manage or cancel it at any time in your App Store account settings. Removing the App does not cancel a subscription.</p>
+        <p>The Lifetime purchase is a single payment. It does not renew and can be restored on the same Apple Account.</p>
+        <p>Prices are shown in the App before you buy and may differ by country. Purchases and refunds are handled by Apple under its own terms, including Apple&#x27;s Licensed Application End User License Agreement: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></p>
+        <h2 id="8-license">8. License</h2>
         <p>Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to use the App on devices you own or control, for your personal and professional reference purposes.</p>
         <p>You may not:</p>
         <ul>
@@ -404,58 +142,57 @@
             <li>Use the App for any unlawful purpose</li>
             <li>Remove any copyright or proprietary notices from the App</li>
         </ul>
-        <h2>8. Intellectual Property</h2>
+        <h2 id="9-intellectual-property">9. Intellectual Property</h2>
         <p>The App, including its design, code, graphics, and content (excluding your imported documents), is owned by the developer and protected by applicable intellectual property laws. Your imported documents remain your property.</p>
-        <h2>9. Disclaimer of Warranties</h2>
-        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP AND ALL CONTENT, INFORMATION, AND DATA PROVIDED THROUGH THE APP ARE PROVIDED ON AN &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; BASIS WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.</p>
-        <p>WE EXPRESSLY DISCLAIM ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, COMPLETENESS, AND NON-INFRINGEMENT.</p>
-        <p>WE DO NOT WARRANT THAT:</p>
+        <h2 id="10-disclaimer-of-warranties">10. Disclaimer of Warranties</h2>
+        <p class="caps">TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE APP AND ALL CONTENT, INFORMATION, AND DATA PROVIDED THROUGH THE APP ARE PROVIDED ON AN &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; BASIS WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.</p>
+        <p class="caps">WE EXPRESSLY DISCLAIM ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY, COMPLETENESS, AND NON-INFRINGEMENT.</p>
+        <p class="caps">WE DO NOT WARRANT THAT:</p>
         <ul>
-            <li>THE APP WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE</li>
-            <li>THE RESULTS OBTAINED FROM THE USE OF THE APP WILL BE ACCURATE, RELIABLE, OR COMPLETE</li>
-            <li>ANY INFORMATION EXTRACTED, PARSED, OR DISPLAYED BY THE APP WILL ACCURATELY REFLECT THE CONTENT OF YOUR SOURCE DOCUMENTS</li>
-            <li>THE APP WILL BE COMPATIBLE WITH ALL DOCUMENT FORMATS OR VERSIONS</li>
-            <li>DEFECTS IN THE APP WILL BE CORRECTED</li>
+            <li class="caps">THE APP WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE</li>
+            <li class="caps">THE RESULTS OBTAINED FROM THE USE OF THE APP WILL BE ACCURATE, RELIABLE, OR COMPLETE</li>
+            <li class="caps">ANY INFORMATION EXTRACTED, PARSED, OR DISPLAYED BY THE APP WILL ACCURATELY REFLECT THE CONTENT OF YOUR SOURCE DOCUMENTS</li>
+            <li class="caps">THE APP WILL BE COMPATIBLE WITH ALL DOCUMENT FORMATS OR VERSIONS</li>
+            <li class="caps">DEFECTS IN THE APP WILL BE CORRECTED</li>
         </ul>
-        <h2>10. Limitation of Liability</h2>
-        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH:</p>
+        <h2 id="11-limitation-of-liability">11. Limitation of Liability</h2>
+        <p class="caps">TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH:</p>
         <ul>
-            <li>YOUR USE OF OR INABILITY TO USE THE APP</li>
-            <li>ANY ERRORS, INACCURACIES, OR OMISSIONS IN THE INFORMATION DISPLAYED BY THE APP</li>
-            <li>ANY OPERATIONAL DECISION MADE BASED ON INFORMATION FROM THE APP</li>
-            <li>ANY UNAUTHORIZED ACCESS TO OR USE OF YOUR DEVICE OR DATA</li>
-            <li>ANY INTERRUPTION OR CESSATION OF THE APP&#x27;S FUNCTIONALITY</li>
+            <li class="caps">YOUR USE OF OR INABILITY TO USE THE APP</li>
+            <li class="caps">ANY ERRORS, INACCURACIES, OR OMISSIONS IN THE INFORMATION DISPLAYED BY THE APP</li>
+            <li class="caps">ANY OPERATIONAL DECISION MADE BASED ON INFORMATION FROM THE APP</li>
+            <li class="caps">ANY UNAUTHORIZED ACCESS TO OR USE OF YOUR DEVICE OR DATA</li>
+            <li class="caps">ANY INTERRUPTION OR CESSATION OF THE APP&#x27;S FUNCTIONALITY</li>
         </ul>
-        <p>WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT WE HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE.</p>
-        <p>IN NO EVENT SHALL OUR TOTAL LIABILITY TO YOU EXCEED THE AMOUNT YOU PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.</p>
-        <p>SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU. IN SUCH JURISDICTIONS, OUR LIABILITY IS LIMITED TO THE GREATEST EXTENT PERMITTED BY LAW.</p>
-        <h2>11. Indemnification</h2>
+        <p class="caps">WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT WE HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGE.</p>
+        <p class="caps">IN NO EVENT SHALL OUR TOTAL LIABILITY TO YOU EXCEED THE AMOUNT YOU PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.</p>
+        <p class="caps">SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, SO THE ABOVE LIMITATIONS MAY NOT APPLY TO YOU. IN SUCH JURISDICTIONS, OUR LIABILITY IS LIMITED TO THE GREATEST EXTENT PERMITTED BY LAW.</p>
+        <h2 id="12-indemnification">12. Indemnification</h2>
         <p>You agree to indemnify, defend, and hold harmless the developer from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or in any way connected with your use of the App or your violation of these Terms.</p>
-        <h2>12. Modifications</h2>
+        <h2 id="13-modifications">13. Modifications</h2>
         <p>We reserve the right to modify, suspend, or discontinue the App at any time without notice. We may also update these Terms from time to time. When we make changes, we will revise the &quot;Effective date&quot; at the top of this page. Your continued use of the App after any changes constitutes acceptance of the updated Terms.</p>
-        <h2>13. Termination</h2>
+        <h2 id="14-termination">14. Termination</h2>
         <p>We may terminate or suspend your access to the App at any time, for any reason, without prior notice. Upon termination, your license to use the App is immediately revoked.</p>
-        <h2>14. Governing Law</h2>
+        <h2 id="15-governing-law">15. Governing Law</h2>
         <p>These Terms shall be governed by and construed in accordance with the laws of the Republic of Turkiye, without regard to its conflict of law provisions.</p>
-        <h2>15. Severability</h2>
+        <h2 id="16-severability">16. Severability</h2>
         <p>If any provision of these Terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary so that the remaining provisions remain in full force and effect.</p>
-        <h2>16. Entire Agreement</h2>
-        <p>These Terms, together with our <a href="/privacy.html">Privacy Policy</a> and the <a href="/community-rules.html">Community Rules</a>, constitute the entire agreement between you and the developer regarding your use of the App.</p>
+        <h2 id="17-entire-agreement">17. Entire Agreement</h2>
+        <p>These Terms, together with our <a href="privacy.html">Privacy Policy</a>, the <a href="community-rules.html">Community Rules</a> and, for purchases, Apple&#x27;s Licensed Application End User License Agreement, constitute the entire agreement between you and the developer regarding your use of the App.</p>
 
-        <h2>Contact Us</h2>
-        <p><a href="mailto:hello@selfdispatch.net">hello@selfdispatch.net</a></p>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-inner">
-            <span class="footer-copy">&copy; 2026 Self Dispatch</span>
-            <div class="footer-links">
-                <a href="index.html">Home</a>
-                <a href="mailto:hello@selfdispatch.net">Support</a>
-            </div>
-        </div>
-    </footer>
-
+        <h2 id="contact-us">Contact Us</h2>
+        <p><a class="em" href="#" rel="nofollow">hello [at] selfdispatch [dot] net</a></p>
+ </article>
+</main>
+<footer>
+ <span>© 2026 Self Dispatch · <a id="em" href="#" rel="nofollow"></a></span>
+ <div class="thm" role="group" aria-label="Appearance"><button type="button" data-t="auto">Auto</button><button type="button" data-t="light">Light</button><button type="button" data-t="dark">Dark</button></div>
+ <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html" aria-current="page">Terms</a><a href="community-rules.html">Community Rules</a><a href="support.html">Support</a></nav>
+</footer>
+<script>
+{const r=document.documentElement,bs=[...document.querySelectorAll('.thm button')],set=t=>{if(t==='auto')delete r.dataset.theme;else r.dataset.theme=t;try{t==='auto'?localStorage.removeItem('sd-theme'):localStorage.setItem('sd-theme',t)}catch(e){}bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.t)));bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===(r.dataset.theme||'auto')))}
+{const v=String.fromCharCode(...'7f727b7b785764727b71737e64677663747f39797263'.match(/../g).map(h=>parseInt(h,16)^23));for(const e of [document.getElementById('em'),...document.querySelectorAll('a.em')]){e.textContent=v;e.href='mailto:'+v}}
+{const ls=[...document.querySelectorAll('aside a')],hs=ls.map(a=>document.getElementById(a.hash.slice(1)));const on=()=>{let k=0;hs.forEach((h,i)=>{if(h.getBoundingClientRect().top<innerHeight*.3)k=i});ls.forEach((a,i)=>a.setAttribute('aria-current',i===k))};addEventListener('scroll',on,{passive:true});on()}
+</script>
 </body>
 </html>
